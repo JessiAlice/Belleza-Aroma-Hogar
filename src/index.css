@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-gold-50: #fbf8f3;
+  --color-gold-100: #f4ebd9;
+  --color-gold-200: #e7d3ae;
+  --color-gold-300: #d6b57d;
+  --color-gold-400: #c69b55;
+  --color-gold-500: #b58037;
+  --color-gold-600: #976529;
+  --color-gold-700: #784c20;
+  --color-gold-800: #5d391b;
+  --color-gold-900: #4a2d18;
+}
+
+/* Custom soft background utility colors */
+.bg-warm-beige {
+  background-color: #faf7f2;
+}
+
+.text-dusty-pink {
+  color: #db9d9c;
+}
+
+.bg-dusty-pink {
+  background-color: #db9d9c;
+}
+
+.bg-dusty-pink-light {
+  background-color: #f7ebea;
+}
+
+/* Elegant glassmorphism & gradients */
+.glass-gold {
+  background: rgba(250, 247, 242, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(214, 181, 125, 0.25);
+}
+
+.shadow-gold-soft {
+  box-shadow: 0 10px 30px -15px rgba(181, 128, 55, 0.15);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Belleza, Aroma & Hogar",
+  "description": "Tienda elegante de belleza, perfumería, cuidado personal y artículos para el hogar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
